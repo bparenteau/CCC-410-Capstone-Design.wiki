@@ -9,4 +9,5 @@ My reasoning for wanting to pursue this project lies in my interest in networkin
 The project itself will consist of downloading and setting up several different network emulation programs and then attempting to build several identical networks in these different programs. These networks will include (at the least):
 * One project consisting of two simple networks connected by two or more switches.  
 * One project consisting of two or more simple networks connected via routers.  
+
 If time allows, this will expand to include more advanced networks running different services and different equipment, but the beginning goal is smaller to allow for these additions if possible. My plan is to take detailed notes on every step of the process of building these projects in each program and ultimately developing a paper and/or presentation showcasing my findings as well as grading each program on different metrics.
